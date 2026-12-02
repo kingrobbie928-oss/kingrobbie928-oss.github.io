@@ -459,7 +459,7 @@ html body .rw-thumb .rwt-craft{position:absolute;left:var(--cx);top:var(--cy);wi
   transition:transform 1s cubic-bezier(.22,.61,.36,1)}
 html[data-theme=light] body .rw-thumb .rwt-craft{filter:drop-shadow(0 3.4cqw 2.8cqw rgba(12,55,67,.24))}
 html body .rw-thumb .rwt-craft img{inset:0;width:100%;height:100%}
-html body .rw-thumb{--cx:4cqw;--cy:18cqw;--cw:72cqw;--tilt:6deg}
+html body .rw-thumb{--cx:4cqw;--cy:21cqw;--cw:72cqw;--tilt:6deg}
 /* hover: it climbs away from the station, nose a little higher; the station settles back */
 html body .rw-thumb:hover .rwt-craft,html body .rw-thumb.tile-active .rwt-craft{transform:translate3d(-3cqw,-4cqw,0) rotate(calc(var(--tilt) + 3deg))}
 html body .rw-thumb:hover .rwt-dev,html body .rw-thumb.tile-active .rwt-dev{transform:scale(1.03)!important}
@@ -477,7 +477,7 @@ html body .rw-thumb .rwt-lock{width:14px;height:14px;fill:none;stroke:currentCol
    the rows baseline-aligned, so the descriptors share one left edge whatever width the numbers are. */
 html body .rw-thumb .rwt-stats{position:absolute;left:7cqw;bottom:calc(56px + 2.5cqw);z-index:3;display:grid;grid-template-columns:max-content max-content;align-items:baseline;column-gap:.6em;row-gap:.52em;font-size:clamp(9px,2.35cqw,13px);pointer-events:none}
 html body .rw-thumb .rws{display:contents}
-html body .rw-thumb .rws-n{font-family:var(--head);font-size:1em;font-weight:500;line-height:1;letter-spacing:.01em;font-variant-numeric:lining-nums tabular-nums;color:#fff;opacity:.92}
+html body .rw-thumb .rws-n{font-family:var(--body);font-size:1em;font-weight:600;line-height:1;letter-spacing:.01em;font-variant-numeric:lining-nums tabular-nums;color:#fff;opacity:.92}
 html body .rw-thumb .rws-l{font-family:var(--body);font-size:.82em;font-weight:500;line-height:1;letter-spacing:0;color:#fff;opacity:.58}
 html[data-theme=light] body .rw-thumb .rws-n{color:#0c3743}
 html[data-theme=light] body .rw-thumb .rws-l{color:#0c3743;opacity:.68}
@@ -964,8 +964,8 @@ html body .proj-card:has(.rt-thumb) .exp-media-name{padding-top:26px;background:
 html body .rt-thumb .rt-logo{position:absolute;left:3.6cqw;top:2.8cqw;width:10cqw;z-index:3;display:block;pointer-events:none}
 html body .proj-card .proj-img .rt-thumb .rt-logo img,html body .proj-card:hover .proj-img .rt-thumb .rt-logo img{display:block;width:100%;height:auto;object-fit:contain;filter:none!important;transform:none!important;transition:none!important}
 /* download count, top-right, mirroring the logo's inset; colours follow the tile's inverted ground */
-html body .rt-thumb .rt-count{position:absolute;right:3.6cqw;top:2.8cqw;z-index:3;display:inline-flex;align-items:center;gap:1.1cqw;color:#0e0d0c;font-family:var(--head);font-size:3cqw;font-weight:600;letter-spacing:.01em;line-height:1;white-space:nowrap;pointer-events:none}
-html body .rt-thumb .rt-count svg{flex:none;width:3.2cqw;height:3.2cqw;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+html body .rt-thumb .rt-count{position:absolute;right:3.6cqw;top:2.8cqw;z-index:3;display:inline-flex;align-items:center;gap:.9cqw;color:#0e0d0c;font-family:var(--head);font-size:2.4cqw;font-weight:600;letter-spacing:.01em;line-height:1;white-space:nowrap;pointer-events:none}
+html body .rt-thumb .rt-count svg{flex:none;width:2.7cqw;height:2.7cqw;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
 html[data-theme=light] body .rt-thumb .rt-count{color:#f0ede6}
 html body .rt-thumb .rt-logo-on-dark{display:none!important}
 html[data-theme=light] body .rt-thumb .rt-logo-on-light{display:none!important}
